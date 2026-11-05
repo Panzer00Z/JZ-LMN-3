@@ -103,7 +103,7 @@ Below is the full sequence: the design files, the bare board, the board with its
 
 ### Results
 
-**What worked**
+**What went well**
 
 - Printing the cover in a translucent filament was the right call - the silkscreen artwork shows through it, so the board reads as finished rather than as a bare PCB under a lid.
 - The diode matrix behaved exactly as expected - no ghosting on multi-key presses once every node had its own diode.
@@ -111,7 +111,7 @@ Below is the full sequence: the design files, the bare board, the board with its
 - The encoder and joystick cluster ended up in the same relative position as the reference design, so muscle memory transferred.
 - The Choc profile really did pay off - the board is noticeably thinner and the case much shallower than the original arrangement allows.
 
-**What did not work**
+**What went wrong**
 
 - The first attempt at the Choc layout inherited the original switch spacing, which left the keys looking lost on the board once the low-profile caps went on.
 - The diode routing had to be redone once the matrix density changed - there was no room for the original's trace style.

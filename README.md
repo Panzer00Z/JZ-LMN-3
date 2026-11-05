@@ -82,19 +82,19 @@ Below is the full sequence: design files, the Choc board, the reference board, a
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="93" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
-<td width="3100%" align="center"><img src="photos/02-pcb-layout.png" width="93" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
-<td width="3100%" align="center"><img src="photos/03-schematic.png" width="93" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="280" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
+<td width="33%" align="center"><img src="photos/02-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/03-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="93" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
-<td width="3100%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="93" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
-<td width="3100%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="93" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
+<td width="33%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="280" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
+<td width="33%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="280" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
+<td width="33%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="280" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/07-reference-board-powered.jpg" width="93" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
-<td width="3100%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="93" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
-<td width="3100%" align="center"><img src="photos/09-reference-board-angle.jpg" width="93" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/07-reference-board-powered.jpg" width="280" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
+<td width="33%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="280" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
+<td width="33%" align="center"><img src="photos/09-reference-board-angle.jpg" width="280" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
 </tr>
 </table>
 </div>
@@ -129,58 +129,58 @@ Below is the full sequence: design files, the Choc board, the reference board, a
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="93" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
-<td width="3100%" align="center"><img src="photos/02-pcb-layout.png" width="93" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
-<td width="3100%" align="center"><img src="photos/03-schematic.png" width="93" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="280" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
+<td width="33%" align="center"><img src="photos/02-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/03-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="93" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
-<td width="3100%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="93" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
-<td width="3100%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="93" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
+<td width="33%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="280" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
+<td width="33%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="280" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
+<td width="33%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="280" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/07-reference-board-powered.jpg" width="93" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
-<td width="3100%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="93" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
-<td width="3100%" align="center"><img src="photos/09-reference-board-angle.jpg" width="93" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/07-reference-board-powered.jpg" width="280" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
+<td width="33%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="280" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
+<td width="33%" align="center"><img src="photos/09-reference-board-angle.jpg" width="280" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/10-reference-board-in-case.jpg" width="93" alt="Side view of the reference board sitting in its 3D-printed case with the USB-C port and knob visible"><br><sub>Reference board in its case</sub></td>
-<td width="3100%" align="center"><img src="photos/12-choc-board-underside.jpg" width="93" alt="Underside of the Choc board showing the matrix diodes and the LMN 3 silkscreen"><br><sub>Choc board, underside</sub></td>
-<td width="3100%" align="center"><img src="photos/13-choc-board-component-side.jpg" width="93" alt="Component side of the Choc board held in the hand"><br><sub>Choc board, component side</sub></td>
+<td width="33%" align="center"><img src="photos/10-reference-board-in-case.jpg" width="280" alt="Side view of the reference board sitting in its 3D-printed case with the USB-C port and knob visible"><br><sub>Reference board in its case</sub></td>
+<td width="33%" align="center"><img src="photos/12-choc-board-underside.jpg" width="280" alt="Underside of the Choc board showing the matrix diodes and the LMN 3 silkscreen"><br><sub>Choc board, underside</sub></td>
+<td width="33%" align="center"><img src="photos/13-choc-board-component-side.jpg" width="280" alt="Component side of the Choc board held in the hand"><br><sub>Choc board, component side</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/14-choc-board-switch-field.jpg" width="93" alt="The Choc board with the keycaps removed, showing the switch field and the matrix"><br><sub>Choc board, switch field</sub></td>
-<td width="3100%" align="center"><img src="photos/15-choc-board-assembled-detail.jpg" width="93" alt="Close-up of the assembled Choc board with its OLED and encoder"><br><sub>Choc board detail</sub></td>
-<td width="3100%" align="center"><img src="photos/16-choc-board-component-side-flat.jpg" width="93" alt="The Choc board laid flat with the component side up"><br><sub>Choc board, component side</sub></td>
+<td width="33%" align="center"><img src="photos/14-choc-board-switch-field.jpg" width="280" alt="The Choc board with the keycaps removed, showing the switch field and the matrix"><br><sub>Choc board, switch field</sub></td>
+<td width="33%" align="center"><img src="photos/15-choc-board-assembled-detail.jpg" width="280" alt="Close-up of the assembled Choc board with its OLED and encoder"><br><sub>Choc board detail</sub></td>
+<td width="33%" align="center"><img src="photos/16-choc-board-component-side-flat.jpg" width="280" alt="The Choc board laid flat with the component side up"><br><sub>Choc board, component side</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/17-both-layouts-orientation.jpg" width="93" alt="The two boards oriented against each other to compare their outlines"><br><sub>Comparing the two outlines</sub></td>
-<td width="3100%" align="center"><img src="photos/18-choc-board-keycaps-detail.jpg" width="93" alt="Close-up of the Choc board's low-profile keycaps and its OLED"><br><sub>Low-profile keycaps</sub></td>
-<td width="3100%" align="center"><img src="photos/19-both-boards-side-by-side.jpg" width="93" alt="Both boards side by side on the desk, one still on the bench with wiring attached"><br><sub>Both boards side by side</sub></td>
+<td width="33%" align="center"><img src="photos/17-both-layouts-orientation.jpg" width="280" alt="The two boards oriented against each other to compare their outlines"><br><sub>Comparing the two outlines</sub></td>
+<td width="33%" align="center"><img src="photos/18-choc-board-keycaps-detail.jpg" width="280" alt="Close-up of the Choc board's low-profile keycaps and its OLED"><br><sub>Low-profile keycaps</sub></td>
+<td width="33%" align="center"><img src="photos/19-both-boards-side-by-side.jpg" width="280" alt="Both boards side by side on the desk, one still on the bench with wiring attached"><br><sub>Both boards side by side</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/20-reference-board-in-hand.jpg" width="93" alt="The reference board lifted in the hand to show its underside and profile"><br><sub>Reference board in hand</sub></td>
-<td width="3100%" align="center"><img src="photos/21-reference-board-edge-profile.jpg" width="93" alt="Edge-on view of the reference board showing the height of the full-height switches"><br><sub>Edge profile of the reference board</sub></td>
-<td width="3100%" align="center"><img src="photos/22-printed-case-bottom.jpg" width="93" alt="The 3D-printed case bottom with its standoffs and internal ribs"><br><sub>Printed case bottom</sub></td>
+<td width="33%" align="center"><img src="photos/20-reference-board-in-hand.jpg" width="280" alt="The reference board lifted in the hand to show its underside and profile"><br><sub>Reference board in hand</sub></td>
+<td width="33%" align="center"><img src="photos/21-reference-board-edge-profile.jpg" width="280" alt="Edge-on view of the reference board showing the height of the full-height switches"><br><sub>Edge profile of the reference board</sub></td>
+<td width="33%" align="center"><img src="photos/22-printed-case-bottom.jpg" width="280" alt="The 3D-printed case bottom with its standoffs and internal ribs"><br><sub>Printed case bottom</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/23-desk-build-setup.jpg" width="93" alt="The board connected to a laptop on the desk during firmware bring-up"><br><sub>Bring-up on the bench</sub></td>
-<td width="3100%" align="center"><img src="photos/24-choc-board-wired-in-case.jpg" width="93" alt="The Choc board wired inside the purple case with the display connected"><br><sub>Choc board wired into the case</sub></td>
-<td width="3100%" align="center"><img src="photos/25-case-internals.jpg" width="93" alt="The purple case with the board and display fitted, wiring visible"><br><sub>Case internals</sub></td>
+<td width="33%" align="center"><img src="photos/23-desk-build-setup.jpg" width="280" alt="The board connected to a laptop on the desk during firmware bring-up"><br><sub>Bring-up on the bench</sub></td>
+<td width="33%" align="center"><img src="photos/24-choc-board-wired-in-case.jpg" width="280" alt="The Choc board wired inside the purple case with the display connected"><br><sub>Choc board wired into the case</sub></td>
+<td width="33%" align="center"><img src="photos/25-case-internals.jpg" width="280" alt="The purple case with the board and display fitted, wiring visible"><br><sub>Case internals</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/26-reference-board-icon-caps-detail.jpg" width="93" alt="Detailed view of the reference board's purple icon keycaps"><br><sub>Icon keycap detail</sub></td>
-<td width="3100%" align="center"><img src="photos/27-reference-board-macro-keys.jpg" width="93" alt="Close-up of the macro key group on the reference board"><br><sub>Macro keys</sub></td>
-<td width="3100%" align="center"><img src="photos/28-reference-board-front.jpg" width="93" alt="Front-on view of the assembled reference board"><br><sub>Reference board, front</sub></td>
+<td width="33%" align="center"><img src="photos/26-reference-board-icon-caps-detail.jpg" width="280" alt="Detailed view of the reference board's purple icon keycaps"><br><sub>Icon keycap detail</sub></td>
+<td width="33%" align="center"><img src="photos/27-reference-board-macro-keys.jpg" width="280" alt="Close-up of the macro key group on the reference board"><br><sub>Macro keys</sub></td>
+<td width="33%" align="center"><img src="photos/28-reference-board-front.jpg" width="280" alt="Front-on view of the assembled reference board"><br><sub>Reference board, front</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/29-reference-board-front-lit.jpg" width="93" alt="Front-on view of the reference board with the indicators lit"><br><sub>Reference board, front, lit</sub></td>
-<td width="3100%" align="center"><img src="photos/30-reference-board-case-side.jpg" width="93" alt="Side view of the reference board in its case"><br><sub>Reference board in case, side</sub></td>
-<td width="3100%" align="center"><img src="photos/31-reference-board-angled.jpg" width="93" alt="Angled view of the reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/29-reference-board-front-lit.jpg" width="280" alt="Front-on view of the reference board with the indicators lit"><br><sub>Reference board, front, lit</sub></td>
+<td width="33%" align="center"><img src="photos/30-reference-board-case-side.jpg" width="280" alt="Side view of the reference board in its case"><br><sub>Reference board in case, side</sub></td>
+<td width="33%" align="center"><img src="photos/31-reference-board-angled.jpg" width="280" alt="Angled view of the reference board"><br><sub>Reference board, angled</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/32-choc-board-underside-detail.jpg" width="93" alt="Underside of the blue Choc board showing the matrix area and the encoder footprint outlines"><br><sub>Choc board underside detail</sub></td>
-<td width="3100%" align="center"><img src="photos/33-choc-board-top-row.jpg" width="93" alt="The upper return leg of the Choc board, component side up"><br><sub>Choc board, return leg</sub></td>
+<td width="33%" align="center"><img src="photos/32-choc-board-underside-detail.jpg" width="280" alt="Underside of the blue Choc board showing the matrix area and the encoder footprint outlines"><br><sub>Choc board underside detail</sub></td>
+<td width="33%" align="center"><img src="photos/33-choc-board-top-row.jpg" width="280" alt="The upper return leg of the Choc board, component side up"><br><sub>Choc board, return leg</sub></td>
 </tr>
 </table>
 </div>

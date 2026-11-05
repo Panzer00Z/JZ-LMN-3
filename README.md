@@ -1,14 +1,14 @@
 <div align="center">
 
-# LMN-3 - Kailh Choc Redo
+# JZ LMN-3
 
-**A redesign of the LMN-3 open-source macropad, re-laid for Kailh Choc low-profile switches.**
+**A Kailh Choc low-profile redesign of the LMN-3 open-source macropad, built on a single custom PCB.**
 
-<p>![Complete%20-%20both%20boards%20built%20and%20working](https://img.shields.io/badge/Complete%20-%20both%20boards%20built%20and%20working-1a7f37) &nbsp; ![Big%20Project](https://img.shields.io/badge/Big%20Project-8250df)</p>
+<p><img src="https://img.shields.io/badge/Complete%20-%20board%20fabricated,%20assembled%20and%20working-1a7f37" alt="Complete - board fabricated, assembled and working" height="20"> &nbsp; <img src="https://img.shields.io/badge/Big%20Project-8250df" alt="Big Project" height="20"></p>
 
-<p>![KiCad](https://img.shields.io/badge/KiCad-8250df) ![Teensy%204.1](https://img.shields.io/badge/Teensy%204.1-8250df) ![Matrix%20Scanning](https://img.shields.io/badge/Matrix%20Scanning-8250df) ![PCB%20Design](https://img.shields.io/badge/PCB%20Design-8250df) ![Kailh%20Choc](https://img.shields.io/badge/Kailh%20Choc-8250df)</p>
+<p><img src="https://img.shields.io/badge/KiCad-8250df" alt="KiCad" height="20"> <img src="https://img.shields.io/badge/Teensy%204.1-8250df" alt="Teensy 4.1" height="20"> <img src="https://img.shields.io/badge/Matrix%20Scanning-8250df" alt="Matrix Scanning" height="20"> <img src="https://img.shields.io/badge/PCB%20Design-8250df" alt="PCB Design" height="20"> <img src="https://img.shields.io/badge/Kailh%20Choc-8250df" alt="Kailh Choc" height="20"></p>
 
-<img src="photos/11-choc-board-assembled.jpg" width="880" alt="The Choc board assembled with low-profile black and white keycaps, an OLED and a single large rotary encoder">
+<img src="photos/24-covered-board-top-down.jpg" width="880" alt="Top-down view of the board under its translucent teal printed cover, with the silkscreen visible through the plastic">
 
 </div>
 
@@ -20,26 +20,26 @@
 |---|---|
 | **Category** | Big Project &middot; Input device and matrix scanning |
 | **Started** | 2022 (reference design) / 2024 (Choc redesign) |
-| **Status** | Complete - both boards built and working |
-| **Core hardware** | Teensy 4.1, 1N4148 diode matrix, EC11 encoders, OLED, Kailh Choc switches |
+| **Status** | Complete - board fabricated, assembled and working |
+| **Core hardware** | Teensy 4.1, 45-switch 1N4148 diode matrix, 4x EC11 encoder, CON-09DS9 joystick, Kailh Choc switches |
 | **Design tools** | KiCad, soldering, 3D printing, Teensyduino |
 | **Scope** | Schematic capture, PCB layout, matrix design, fabrication, assembly and firmware bring-up |
 
 ## Overview
 
-The LMN-3 is an open-source macropad built around a Teensy 4.1 and a diode-scanned switch matrix, with rotary encoders, a joystick and an OLED. The reference design uses full-height mechanical keyboard switches, which set the board's height and the depth of the case.
+The LMN-3 is an open-source macropad built around a Teensy 4.1 and a diode-scanned switch matrix, with four rotary encoders, a joystick and a display. The reference design uses full-height mechanical keyboard switches, and those switches set the height of the board and the depth of the case.
 
-My version re-lays the board around **Kailh Choc** low-profile switches. Choc switches sit far lower, which changes the mechanical constraint on the PCB: the board can be thinner, the case can be shorter, and the keycaps sit closer to the desk. Making that change properly meant redoing the footprint placement, the plate and the case rather than dropping different switches into the existing board.
+My version re-lays the board around **Kailh Choc** low-profile switches. Choc switches sit far lower, which changes the mechanical constraint on the PCB: the board can be thinner, the case can be shorter, and the keycaps sit closer to the desk. Doing that properly meant redoing the footprint placement, the plate and the case rather than dropping different switches into the existing board.
 
-Both boards are in this repository. The blue board is the Choc redesign documented here; the teal board is the reference design, built alongside it so the two could be compared side by side on the desk and in the hand.
+There is one board, and it is the blue PCB: a 45-key matrix, four EC11 rotary encoders, a joystick and a Teensy 4.1. It is shown two ways in the photographs - bare, with the low-profile caps and the silkscreen graphics exposed, and fitted with a **translucent teal 3D-printed cover**, which is why the board reads as teal in some of the shots. The silkscreen and the copper are visible straight through the plastic.
 
 ### Goals
 
 - Re-design the board so it is correct for low-profile Choc switches rather than mechanically compatible with them.
 - Keep the diode-matrix approach so ghosting is handled in hardware.
 - Keep the matrix scan rate high enough for no perceptible latency.
-- Produce a case that suits the lower profile instead of reusing the original depth.
-- Build the reference design as well, so the two could be compared directly.
+- Produce a cover that suits the lower profile instead of reusing the original depth.
+- Print a translucent cover so the silkscreen artwork stays visible.
 
 ### Planning and design
 
@@ -47,9 +47,9 @@ Choc switches have a different footprint, a different travel and a different ste
 
 The diode count follows the matrix size rather than the switch count - one 1N4148 per matrix node - so the layout has to leave room for 49 diodes as well as the switch footprints. Getting that right on a dense board is most of the layout work.
 
-The board is L-shaped, with the main key field on one edge and the encoder, display and control cluster on a return leg, which keeps the footprint narrow on a desk.
+The board is L-shaped, with the main key field on one edge and the encoder cluster and joystick on a return leg, which keeps the footprint narrow on a desk.
 
-The 3D-printed case was designed around the new key height, with the display and the encoder reachable in the same place as the original.
+The cover was printed in a translucent filament so the silkscreen - the LMN 3 logo, the hearts and the robot artwork - reads through the plastic instead of being hidden underneath it.
 
 #### Design decisions
 
@@ -57,44 +57,46 @@ The 3D-printed case was designed around the new key height, with the display and
 |---|---|
 | Keep the 1N4148 diode matrix rather than switch to a microcontroller with a native key-matrix peripheral | The matrix is the proven part of the reference design and it scales to the full key count without any changes to the scan firmware. |
 | Re-place every switch footprint rather than adapting the original layout | Choc's low profile makes the original spacing look wrong and would leave tall standoffs where they are no longer needed. |
-| L-shaped board outline | It gives a wide key field with a narrow return leg for the encoder and display, which keeps the overall footprint small. |
-| Build the reference board as well | Having both on the same desk made the profile and layout differences obvious in a way that reading the two schematics never did. |
+| L-shaped board outline | It gives a wide key field with a narrow return leg for the encoders and the joystick, which keeps the overall footprint small. |
+| Print the cover in a translucent filament | The board carries a lot of silkscreen artwork. A translucent cover keeps it visible while still protecting the switches and the electronics. |
+| Keep the encoder and joystick cluster on the return leg | It puts the analogue controls where a thumb and a finger naturally fall, separated from the matrix area so they cannot be hit by accident. |
 
 ### Key components
 
 | Component | Specification | Qty |
 |---|---|---|
-| Teensy 4.1 | Main microcontroller | 1 |
+| Teensy 4.1 | Main microcontroller, USB-C | 1 |
 | 1N4148 | Switch matrix diodes, one per node | 49 |
-| EC11 rotary encoder | Rotary encoders | 4 |
-| Kailh Choc switches | Low-profile key switches | as laid out |
-| OLED display | Status and layer display | 1 |
-| Joystick | COM-09032 analogue thumbstick | 1 |
-| Arduino header strips | Expansion headers | 2 |
+| Kailh Choc switches | Low-profile key switches | 45 |
+| EC11 rotary encoder | Rotary encoders with coloured knobs | 4 |
+| Joystick | CON-09DS9 analogue thumbstick (SparkFun COM-09032) | 1 |
+| Display module | Status and layer display, fitted at the left end | 1 |
 | USB-C connector | Power and data | 1 |
-| 3D-printed case | Choc-height enclosure | 1 |
+| 12 MHz crystal | Clock for the Teensy | 1 |
+| 3D-printed cover | Translucent teal, printed to suit the Choc profile | 1 |
+| 3D-printed case | Lower enclosure | 1 |
 
 ### Build and testing
 
-Below is the full sequence: design files, the Choc board, the reference board, and the two cases.
+Below is the full sequence: the design files, the bare board, the board with its translucent cover fitted, the cover on its own, and the finished unit in its case.
 
 <div align="center">
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="280" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
-<td width="33%" align="center"><img src="photos/02-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
-<td width="33%" align="center"><img src="photos/03-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/02-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/03-bare-board-switch-field.jpg" width="280" alt="The bare board with the keycaps removed, showing the switch field and the matrix"><br><sub>Bare board, switch field</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="280" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
-<td width="33%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="280" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
-<td width="33%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="280" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
+<td width="33%" align="center"><img src="photos/04-bare-board-underside-with-controller.jpg" width="280" alt="Underside of the bare board with the Teensy 4.1 module fitted"><br><sub>Bare board, controller fitted</sub></td>
+<td width="33%" align="center"><img src="photos/05-bare-board-underside.jpg" width="280" alt="Underside of the bare board on a patterned cloth, showing the matrix diodes and the LMN 3 silkscreen"><br><sub>Bare board, underside</sub></td>
+<td width="33%" align="center"><img src="photos/06-bare-board-underside-in-hand.jpg" width="280" alt="Underside of the bare board held in the hand, with the robot and heart artwork on the silkscreen"><br><sub>Bare board, underside in hand</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/07-reference-board-powered.jpg" width="280" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
-<td width="33%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="280" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
-<td width="33%" align="center"><img src="photos/09-reference-board-angle.jpg" width="280" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/07-bare-board-underside-on-cloth.jpg" width="280" alt="Underside of the bare blue board lying on a patterned cloth, showing the LMN 3 silkscreen"><br><sub>Bare board underside</sub></td>
+<td width="33%" align="center"><img src="photos/08-bare-board-underside-l-shape.jpg" width="280" alt="The underside of the bare board from a wider angle, showing the full L-shaped outline"><br><sub>Bare board, L-shaped outline</sub></td>
+<td width="33%" align="center"><img src="photos/09-bare-board-with-display-module.jpg" width="280" alt="The bare board with the display module laid over the top of the key field, still on its protective film"><br><sub>Display module on the board</sub></td>
 </tr>
 </table>
 </div>
@@ -103,25 +105,27 @@ Below is the full sequence: design files, the Choc board, the reference board, a
 
 **What worked**
 
-- Building both boards made the redesign legible. Sitting the two next to each other showed immediately what the low-profile switches bought in terms of board height.
+- Printing the cover in a translucent filament was the right call - the silkscreen artwork shows through it, so the board reads as finished rather than as a bare PCB under a lid.
 - The diode matrix behaved exactly as expected - no ghosting on multi-key presses once every node had its own diode.
-- The OLED and the encoder cluster ended up in the same relative position as the original, so muscle memory from the reference design transferred.
-- The 3D-printed case fit the Choc board without modification once the plate height was correct.
+- The board is a single piece, so there is no inter-board connector anywhere in the assembly.
+- The encoder and joystick cluster ended up in the same relative position as the reference design, so muscle memory transferred.
+- The Choc profile really did pay off - the board is noticeably thinner and the case much shallower than the original arrangement allows.
 
 **What did not work**
 
 - The first attempt at the Choc layout inherited the original switch spacing, which left the keys looking lost on the board once the low-profile caps went on.
-- The 74HCT-style level shifting and diode routing had to be redone once the matrix density changed - there was no room for the original's trace style.
-- The case was printed twice: the first version had the display window and the encoder in the wrong positions.
-- Firmware brought up on the Choc board initially reused the reference build, so the encoder step size and the layer switching had to be retuned for the new layout.
+- The diode routing had to be redone once the matrix density changed - there was no room for the original's trace style.
+- The cover was printed more than once: the first version had the display window and the encoder openings in the wrong positions.
+- Firmware bring-up initially reused the reference build, so the encoder step size and the layer switching had to be retuned for the new layout.
+- The first translucent print was too cloudy to read the silkscreen through, and had to be reprinted with a clearer filament.
 
 **What I would change in the next iteration**
 
-- Replace the diode matrix with a hardware key-matrix peripheral if a newer Teensy supports the key count directly.
 - Route the matrix so the diodes sit in a single regular bank rather than scattered, which would make the board easier to rework.
-- Print the case with a translucent lid so the matrix is visible when debugging.
-- Add a second encoder bank for a four-encoder variant, since the original design proved that four encoders fit comfortably.
-- Design a matching low-profile companion pad once the Choc layout is settled.
+- Print the cover with a clearer filament and a thinner wall so the artwork reads more sharply.
+- Add a second encoder bank for a four-encoder variant, since four encoders fit comfortably on the return leg.
+- Design a matching low-profile companion pad once this layout is settled.
+- Move the display to a fixed mounting rather than clipping it over the joystick area.
 
 ### Full build gallery
 
@@ -129,67 +133,68 @@ Below is the full sequence: design files, the Choc board, the reference board, a
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="photos/01-reference-board-top-down.jpg" width="280" alt="Top-down view of the reference board showing the full key layout"><br><sub>Reference board, top down</sub></td>
-<td width="33%" align="center"><img src="photos/02-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the switch matrix, encoder footprints and routing"><br><sub>PCB layout</sub></td>
-<td width="33%" align="center"><img src="photos/03-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/02-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
+<td width="33%" align="center"><img src="photos/03-bare-board-switch-field.jpg" width="280" alt="The bare board with the keycaps removed, showing the switch field and the matrix"><br><sub>Bare board, switch field</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/04-choc-board-first-look.jpg" width="280" alt="The Choc board held in the hand beside the 3D-printed case and its small display"><br><sub>The Choc board</sub></td>
-<td width="33%" align="center"><img src="photos/05-choc-board-in-case.jpg" width="280" alt="Choc board mounted in the purple 3D-printed case with the small display powered up and showing a value"><br><sub>Board in its case</sub></td>
-<td width="33%" align="center"><img src="photos/06-reference-board-assembled.jpg" width="280" alt="The reference LMN-3 board assembled with its purple icon keycaps and coloured encoder knobs"><br><sub>Reference board, assembled</sub></td>
+<td width="33%" align="center"><img src="photos/04-bare-board-underside-with-controller.jpg" width="280" alt="Underside of the bare board with the Teensy 4.1 module fitted"><br><sub>Bare board, controller fitted</sub></td>
+<td width="33%" align="center"><img src="photos/05-bare-board-underside.jpg" width="280" alt="Underside of the bare board on a patterned cloth, showing the matrix diodes and the LMN 3 silkscreen"><br><sub>Bare board, underside</sub></td>
+<td width="33%" align="center"><img src="photos/06-bare-board-underside-in-hand.jpg" width="280" alt="Underside of the bare board held in the hand, with the robot and heart artwork on the silkscreen"><br><sub>Bare board, underside in hand</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/07-reference-board-powered.jpg" width="280" alt="The reference board with the display and indicator LEDs lit"><br><sub>Reference board, powered</sub></td>
-<td width="33%" align="center"><img src="photos/08-reference-icon-keycaps.jpg" width="280" alt="Close-up of the reference board's icon keycaps and its rotary encoder knobs"><br><sub>Reference icon keycaps</sub></td>
-<td width="33%" align="center"><img src="photos/09-reference-board-angle.jpg" width="280" alt="Angled view of the assembled reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/07-bare-board-underside-on-cloth.jpg" width="280" alt="Underside of the bare blue board lying on a patterned cloth, showing the LMN 3 silkscreen"><br><sub>Bare board underside</sub></td>
+<td width="33%" align="center"><img src="photos/08-bare-board-underside-l-shape.jpg" width="280" alt="The underside of the bare board from a wider angle, showing the full L-shaped outline"><br><sub>Bare board, L-shaped outline</sub></td>
+<td width="33%" align="center"><img src="photos/09-bare-board-with-display-module.jpg" width="280" alt="The bare board with the display module laid over the top of the key field, still on its protective film"><br><sub>Display module on the board</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/10-reference-board-in-case.jpg" width="280" alt="Side view of the reference board sitting in its 3D-printed case with the USB-C port and knob visible"><br><sub>Reference board in its case</sub></td>
-<td width="33%" align="center"><img src="photos/12-choc-board-underside.jpg" width="280" alt="Underside of the Choc board showing the matrix diodes and the LMN 3 silkscreen"><br><sub>Choc board, underside</sub></td>
-<td width="33%" align="center"><img src="photos/13-choc-board-component-side.jpg" width="280" alt="Component side of the Choc board held in the hand"><br><sub>Choc board, component side</sub></td>
+<td width="33%" align="center"><img src="photos/10-bare-board-display-and-keys.jpg" width="280" alt="The bare board with the display fitted at the left end, alongside the keycaps and the joystick"><br><sub>Bare board with the display</sub></td>
+<td width="33%" align="center"><img src="photos/11-bare-board-assembled.jpg" width="280" alt="The bare PCB with its low-profile keycaps, the four encoders and the joystick, with no cover fitted"><br><sub>The bare board</sub></td>
+<td width="33%" align="center"><img src="photos/12-bare-board-top-down.jpg" width="280" alt="The bare board from directly above, showing the full key field and the four encoders"><br><sub>Bare board, top down</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/14-choc-board-switch-field.jpg" width="280" alt="The Choc board with the keycaps removed, showing the switch field and the matrix"><br><sub>Choc board, switch field</sub></td>
-<td width="33%" align="center"><img src="photos/15-choc-board-assembled-detail.jpg" width="280" alt="Close-up of the assembled Choc board with its OLED and encoder"><br><sub>Choc board detail</sub></td>
-<td width="33%" align="center"><img src="photos/16-choc-board-component-side-flat.jpg" width="280" alt="The Choc board laid flat with the component side up"><br><sub>Choc board, component side</sub></td>
+<td width="33%" align="center"><img src="photos/13-covered-board-with-icon-caps.jpg" width="280" alt="The board under its translucent teal cover, carrying the icon keycaps and the coloured encoder knobs"><br><sub>Covered, with the icon keycaps</sub></td>
+<td width="33%" align="center"><img src="photos/14-covered-board-with-icon-caps-angle.jpg" width="280" alt="The same covered board from a second angle, with the display and the encoders on the return leg"><br><sub>Covered, second angle</sub></td>
+<td width="33%" align="center"><img src="photos/15-covered-board-angle.jpg" width="280" alt="Angled view of the covered board, showing the L-shaped outline and the encoder bank"><br><sub>Angled view</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/17-both-layouts-orientation.jpg" width="280" alt="The two boards oriented against each other to compare their outlines"><br><sub>Comparing the two outlines</sub></td>
-<td width="33%" align="center"><img src="photos/18-choc-board-keycaps-detail.jpg" width="280" alt="Close-up of the Choc board's low-profile keycaps and its OLED"><br><sub>Low-profile keycaps</sub></td>
-<td width="33%" align="center"><img src="photos/19-both-boards-side-by-side.jpg" width="280" alt="Both boards side by side on the desk, one still on the bench with wiring attached"><br><sub>Both boards side by side</sub></td>
+<td width="33%" align="center"><img src="photos/16-icon-keycaps-detail.jpg" width="280" alt="Close-up of the icon keycaps and the coloured encoder knobs sitting on the translucent cover"><br><sub>Icon keycaps and encoders</sub></td>
+<td width="33%" align="center"><img src="photos/17-icon-keycaps-closeup.jpg" width="280" alt="Close-up of the icon keycaps on the covered board"><br><sub>Icon keycaps</sub></td>
+<td width="33%" align="center"><img src="photos/18-covered-board-with-icon-caps-angled.jpg" width="280" alt="Angled view of the covered board with the icon keycaps fitted"><br><sub>Covered, angled</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/20-reference-board-in-hand.jpg" width="280" alt="The reference board lifted in the hand to show its underside and profile"><br><sub>Reference board in hand</sub></td>
-<td width="33%" align="center"><img src="photos/21-reference-board-edge-profile.jpg" width="280" alt="Edge-on view of the reference board showing the height of the full-height switches"><br><sub>Edge profile of the reference board</sub></td>
-<td width="33%" align="center"><img src="photos/22-printed-case-bottom.jpg" width="280" alt="The 3D-printed case bottom with its standoffs and internal ribs"><br><sub>Printed case bottom</sub></td>
+<td width="33%" align="center"><img src="photos/19-covered-board-icon-caps-angled.jpg" width="280" alt="Angled view of the covered board with the icon keycaps"><br><sub>Covered, angled, icon caps</sub></td>
+<td width="33%" align="center"><img src="photos/20-covered-board-front.jpg" width="280" alt="Front-on view of the covered board with the display and the icon keycaps"><br><sub>Covered board, front</sub></td>
+<td width="33%" align="center"><img src="photos/21-covered-board-front-detail.jpg" width="280" alt="Front-on view of the covered board from a slightly different angle"><br><sub>Covered board, front, second angle</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/23-desk-build-setup.jpg" width="280" alt="The board connected to a laptop on the desk during firmware bring-up"><br><sub>Bring-up on the bench</sub></td>
-<td width="33%" align="center"><img src="photos/24-choc-board-wired-in-case.jpg" width="280" alt="The Choc board wired inside the purple case with the display connected"><br><sub>Choc board wired into the case</sub></td>
-<td width="33%" align="center"><img src="photos/25-case-internals.jpg" width="280" alt="The purple case with the board and display fitted, wiring visible"><br><sub>Case internals</sub></td>
+<td width="33%" align="center"><img src="photos/22-covered-board-silkscreen-through-cover.jpg" width="280" alt="The covered board held in the hand, with the LMN 3 silkscreen and the heart artwork visible through the translucent plastic"><br><sub>Silkscreen through the cover</sub></td>
+<td width="33%" align="center"><img src="photos/23-covered-board-in-hand.jpg" width="280" alt="The covered board held in the hand, showing the keycaps and the encoder bank"><br><sub>Covered board in hand</sub></td>
+<td width="33%" align="center"><img src="photos/25-covered-board-on-the-desk.jpg" width="280" alt="The covered board on the desk next to a keyboard and a single-board computer"><br><sub>Covered board on the desk</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/26-reference-board-icon-caps-detail.jpg" width="280" alt="Detailed view of the reference board's purple icon keycaps"><br><sub>Icon keycap detail</sub></td>
-<td width="33%" align="center"><img src="photos/27-reference-board-macro-keys.jpg" width="280" alt="Close-up of the macro key group on the reference board"><br><sub>Macro keys</sub></td>
-<td width="33%" align="center"><img src="photos/28-reference-board-front.jpg" width="280" alt="Front-on view of the assembled reference board"><br><sub>Reference board, front</sub></td>
+<td width="33%" align="center"><img src="photos/26-printed-cover-underside.jpg" width="280" alt="Underside of the 3D-printed translucent cover, showing its rubber feet and the mounting holes"><br><sub>The printed cover</sub></td>
+<td width="33%" align="center"><img src="photos/27-bare-board-in-hand-with-case.jpg" width="280" alt="The bare blue PCB held in the hand beside the purple case, with the translucent cover and the display already fitted in the case"><br><sub>The bare board and the case</sub></td>
+<td width="33%" align="center"><img src="photos/28-board-fitted-in-case.jpg" width="280" alt="The board and its cover fitted in the purple case, with the display powered up"><br><sub>Fitted in the case</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/29-reference-board-front-lit.jpg" width="280" alt="Front-on view of the reference board with the indicators lit"><br><sub>Reference board, front, lit</sub></td>
-<td width="33%" align="center"><img src="photos/30-reference-board-case-side.jpg" width="280" alt="Side view of the reference board in its case"><br><sub>Reference board in case, side</sub></td>
-<td width="33%" align="center"><img src="photos/31-reference-board-angled.jpg" width="280" alt="Angled view of the reference board"><br><sub>Reference board, angled</sub></td>
+<td width="33%" align="center"><img src="photos/29-covered-board-in-case.jpg" width="280" alt="The covered board sitting in its purple case, with the USB-C port and a knob visible at the side"><br><sub>Covered board in its case</sub></td>
+<td width="33%" align="center"><img src="photos/30-covered-board-in-case-side.jpg" width="280" alt="Side view of the covered board in its case"><br><sub>Covered board in case, side</sub></td>
+<td width="33%" align="center"><img src="photos/31-board-wired-in-case.jpg" width="280" alt="The board wired inside the purple case with the display connected"><br><sub>Board wired into the case</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/32-choc-board-underside-detail.jpg" width="280" alt="Underside of the blue Choc board showing the matrix area and the encoder footprint outlines"><br><sub>Choc board underside detail</sub></td>
-<td width="33%" align="center"><img src="photos/33-choc-board-top-row.jpg" width="280" alt="The upper return leg of the Choc board, component side up"><br><sub>Choc board, return leg</sub></td>
+<td width="33%" align="center"><img src="photos/32-case-interior-detail.jpg" width="280" alt="The case with the board, the cover and the display fitted, wiring visible"><br><sub>Case internals</sub></td>
+<td width="33%" align="center"><img src="photos/33-desk-build-setup.jpg" width="280" alt="The board connected to a laptop on the desk during firmware bring-up"><br><sub>Bring-up on the bench</sub></td>
 </tr>
 </table>
 </div>
 
 ### Credits and references
 
-- **LMN-3** by [stonepreston](https://github.com/FundamentalFrequency/LMN-3-ECAD) - the reference open-source design this project redesigns (CC BY-SA 4.0). The schematic, layout and case work in this repository are my own.
-- **[keyswitch-kicad-library](https://github.com/perigoso/keyswitch-kicad-library)** by perigoso - used for the reference design's switch footprints.
-- KiCad footprints and 3D models for the encoders, Teensy 4.1 and the joystick come from the vendors' own libraries.
+- **LMN-3** by [stonepreston](https://github.com/FundamentalFrequency/LMN-3-ECAD) - the open-source design this project redesigns for low-profile switches (CC BY-SA 4.0). My work is the Choc re-layout of the board, the cover and the case design, the assembly and the firmware.
+- **[keyswitch-kicad-library](https://github.com/perigoso/keyswitch-kicad-library)** by perigoso - switch footprints used by the reference design.
+- The icon artwork in this project's folder (the robot, the hearts and the NES controller) comes from the upstream LMN-3 project and is **not my own work**.
+- KiCad footprints and 3D models for the encoders, the Teensy 4.1 and the joystick come from the vendors' own libraries.
 
 ---
 

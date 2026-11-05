@@ -4,7 +4,7 @@
 
 **A Kailh Choc low-profile redesign of the LMN-3 open-source macropad, built on a single custom PCB.**
 
-<p><img src="https://img.shields.io/badge/Complete%20-%20board%20fabricated,%20assembled%20and%20working-1a7f37" alt="Complete - board fabricated, assembled and working" height="20"> &nbsp; <img src="https://img.shields.io/badge/Big%20Project-8250df" alt="Big Project" height="20"></p>
+<p><img src="https://img.shields.io/badge/Complete%20-%20board%20fabricated,%20assembled%20and%20working-1a7f37" alt="Complete - board fabricated, assembled and working" height="20"></p>
 
 <p><img src="https://img.shields.io/badge/KiCad-8250df" alt="KiCad" height="20"> <img src="https://img.shields.io/badge/Teensy%204.1-8250df" alt="Teensy 4.1" height="20"> <img src="https://img.shields.io/badge/Matrix%20Scanning-8250df" alt="Matrix Scanning" height="20"> <img src="https://img.shields.io/badge/PCB%20Design-8250df" alt="PCB Design" height="20"> <img src="https://img.shields.io/badge/Kailh%20Choc-8250df" alt="Kailh Choc" height="20"></p>
 
@@ -18,7 +18,7 @@
 
 |  |  |
 |---|---|
-| **Category** | Big Project &middot; Input device and matrix scanning |
+| **Focus** | Input device and matrix scanning |
 | **Started** | 2022 (reference design) / 2024 (Choc redesign) |
 | **Status** | Complete - board fabricated, assembled and working |
 | **Core hardware** | Teensy 4.1, 45-switch 1N4148 diode matrix, 4x EC11 encoder, CON-09DS9 joystick, Kailh Choc switches |

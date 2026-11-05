@@ -6,7 +6,7 @@
 
 <p><img src="https://img.shields.io/badge/Complete%20-%20board%20fabricated,%20assembled%20and%20working-1a7f37" alt="Complete - board fabricated, assembled and working" height="20"></p>
 
-<p><img src="https://img.shields.io/badge/KiCad-8250df" alt="KiCad" height="20"> <img src="https://img.shields.io/badge/Teensy%204.1-8250df" alt="Teensy 4.1" height="20"> <img src="https://img.shields.io/badge/Matrix%20Scanning-8250df" alt="Matrix Scanning" height="20"> <img src="https://img.shields.io/badge/PCB%20Design-8250df" alt="PCB Design" height="20"> <img src="https://img.shields.io/badge/Kailh%20Choc-8250df" alt="Kailh Choc" height="20"></p>
+<p><img src="https://img.shields.io/badge/KiCad-8250df" alt="KiCad" height="20"> <img src="https://img.shields.io/badge/Fusion%20360-8250df" alt="Fusion 360" height="20"> <img src="https://img.shields.io/badge/Teensy%204.1-8250df" alt="Teensy 4.1" height="20"> <img src="https://img.shields.io/badge/Teensyduino-8250df" alt="Teensyduino" height="20"> <img src="https://img.shields.io/badge/Matrix%20Scanning-8250df" alt="Matrix Scanning" height="20"> <img src="https://img.shields.io/badge/PCB%20Design-8250df" alt="PCB Design" height="20"> <img src="https://img.shields.io/badge/Kailh%20Choc-8250df" alt="Kailh Choc" height="20"></p>
 
 <img src="photos/24-covered-board-top-down.jpg" width="880" alt="Top-down view of the board under its translucent teal printed cover, with the silkscreen visible through the plastic">
 
@@ -22,7 +22,7 @@
 | **Started** | 2022 (reference design) / 2024 (Choc redesign) |
 | **Status** | Complete - board fabricated, assembled and working |
 | **Core hardware** | Teensy 4.1, 45-switch 1N4148 diode matrix, 4x EC11 encoder, CON-09DS9 joystick, Kailh Choc switches |
-| **Design tools** | KiCad, soldering, 3D printing, Teensyduino |
+| **Design tools** | KiCad, Fusion 360, Teensyduino, soldering, 3D printing |
 | **Scope** | Schematic capture, PCB layout, matrix design, fabrication, assembly and firmware bring-up |
 
 ## Overview
@@ -75,6 +75,20 @@ The cover was printed in a translucent filament so the silkscreen - the LMN 3 lo
 | 12 MHz crystal | Clock for the Teensy | 1 |
 | 3D-printed cover | Translucent teal, printed to suit the Choc profile | 1 |
 | 3D-printed case | Lower enclosure | 1 |
+
+### Software and tools
+
+The reference design already carried a schematic and a board, so the work here was a re-layout: the same matrix, rebuilt around low-profile switches.
+
+| Tool | Category | What it was used for |
+|---|---|---|
+| KiCad - Eeschema and Pcbnew | EDA | The re-layout. The switch matrix, the 49 diodes, the encoders, the joystick and the Teensy 4.1 footprint were redrawn so a Choc board fits under a shorter case, and the board and its rules live in the same project as the schematic. |
+| KiCad Fabrication Toolkit | Fabrication | The production package - Gerber and Excellon drill set, pick-and-place position file, IPC-D-356 netlist, and the assembly package. |
+| Gerber order packages | Fabrication | Ordered-ready packages prepared for Elecrow, FusionPCB, JLCPCB and PCBWay. |
+| Fusion 360 | 3D CAD | The cover and the case. Choc switches sit lower than the full-height switches the reference case was drawn around, so the case had to be redrawn as well as the board. |
+| Teensyduino | Firmware | Building and flashing the Teensy 4.1 firmware that drives the matrix, the encoders and the joystick. |
+| Soldering station and microscope | Assembly | Assembling a 45-switch, 49-diode matrix by hand, where a single cold joint is a switch that does not register. |
+| 3D printing | Fabrication | The cover and the case. |
 
 ### Build and testing
 

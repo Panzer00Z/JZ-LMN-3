@@ -2,7 +2,7 @@
 
 # JZ LMN-3
 
-**A Kailh Choc low-profile redesign of the LMN-3 open-source macropad, built on a single custom PCB.**
+**A Kailh Choc low-profile redesign of the LMN-3, an open source DAW-in-a-box, built on a single custom PCB.**
 
 <p><img src="https://img.shields.io/badge/Complete%20-%20board%20fabricated,%20assembled%20and%20working-1a7f37" alt="Complete - board fabricated, assembled and working" height="20"></p>
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-The LMN-3 is an open-source macropad built around a Teensy 4.1 and a diode-scanned switch matrix, with four rotary encoders, a joystick and a display. The reference design uses full-height mechanical keyboard switches, and those switches set the height of the board and the depth of the case.
+The LMN-3 is an open source DAW-in-a-box: a hardware music workstation built around a Teensy 4.1 and a diode-scanned switch matrix, with four rotary encoders, a joystick and a display. The reference design uses full-height mechanical keyboard switches, and those switches set the height of the board and the depth of the case.
 
 My version re-lays the board around **Kailh Choc** low-profile switches. Choc switches sit far lower, which changes the mechanical constraint on the PCB: the board can be thinner, the case can be shorter, and the keycaps sit closer to the desk. Doing that properly meant redoing the footprint placement, the plate and the case rather than dropping different switches into the existing board.
 
@@ -98,7 +98,7 @@ Below is the full sequence: the design files, the bare board, the board with its
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the LMN-3 board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
 <td width="33%" align="center"><img src="photos/02-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
 <td width="33%" align="center"><img src="photos/03-bare-board-switch-field.jpg" width="280" alt="The bare board with the keycaps removed, showing the switch field and the matrix"><br><sub>Bare board, switch field</sub></td>
 </tr>
@@ -147,7 +147,7 @@ Below is the full sequence: the design files, the bare board, the board with its
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the macropad board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
+<td width="33%" align="center"><img src="photos/01-pcb-layout.png" width="280" alt="KiCad PCB layout of the LMN-3 board showing the 45-switch matrix, the four EC11 encoder footprints and the joystick"><br><sub>PCB layout</sub></td>
 <td width="33%" align="center"><img src="photos/02-schematic.png" width="280" alt="KiCad schematic showing the switch matrix rows and columns with the diode network and the Teensy 4.1"><br><sub>Schematic</sub></td>
 <td width="33%" align="center"><img src="photos/03-bare-board-switch-field.jpg" width="280" alt="The bare board with the keycaps removed, showing the switch field and the matrix"><br><sub>Bare board, switch field</sub></td>
 </tr>
@@ -162,38 +162,28 @@ Below is the full sequence: the design files, the bare board, the board with its
 <td width="33%" align="center"><img src="photos/09-bare-board-with-display-module.jpg" width="280" alt="The bare board with the display module laid over the top of the key field, still on its protective film"><br><sub>Display module on the board</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/10-bare-board-display-and-keys.jpg" width="280" alt="The bare board with the display fitted at the left end, alongside the keycaps and the joystick"><br><sub>Bare board with the display</sub></td>
 <td width="33%" align="center"><img src="photos/11-bare-board-assembled.jpg" width="280" alt="The bare PCB with its low-profile keycaps, the four encoders and the joystick, with no cover fitted"><br><sub>The bare board</sub></td>
-<td width="33%" align="center"><img src="photos/12-bare-board-top-down.jpg" width="280" alt="The bare board from directly above, showing the full key field and the four encoders"><br><sub>Bare board, top down</sub></td>
-</tr>
-<tr>
 <td width="33%" align="center"><img src="photos/13-covered-board-with-icon-caps.jpg" width="280" alt="The board under its translucent teal cover, carrying the icon keycaps and the coloured encoder knobs"><br><sub>Covered, with the icon keycaps</sub></td>
-<td width="33%" align="center"><img src="photos/14-covered-board-with-icon-caps-angle.jpg" width="280" alt="The same covered board from a second angle, with the display and the encoders on the return leg"><br><sub>Covered, second angle</sub></td>
 <td width="33%" align="center"><img src="photos/15-covered-board-angle.jpg" width="280" alt="Angled view of the covered board, showing the L-shaped outline and the encoder bank"><br><sub>Angled view</sub></td>
 </tr>
 <tr>
 <td width="33%" align="center"><img src="photos/16-icon-keycaps-detail.jpg" width="280" alt="Close-up of the icon keycaps and the coloured encoder knobs sitting on the translucent cover"><br><sub>Icon keycaps and encoders</sub></td>
-<td width="33%" align="center"><img src="photos/17-icon-keycaps-closeup.jpg" width="280" alt="Close-up of the icon keycaps on the covered board"><br><sub>Icon keycaps</sub></td>
-<td width="33%" align="center"><img src="photos/18-covered-board-with-icon-caps-angled.jpg" width="280" alt="Angled view of the covered board with the icon keycaps fitted"><br><sub>Covered, angled</sub></td>
-</tr>
-<tr>
 <td width="33%" align="center"><img src="photos/19-covered-board-icon-caps-angled.jpg" width="280" alt="Angled view of the covered board with the icon keycaps"><br><sub>Covered, angled, icon caps</sub></td>
-<td width="33%" align="center"><img src="photos/20-covered-board-front.jpg" width="280" alt="Front-on view of the covered board with the display and the icon keycaps"><br><sub>Covered board, front</sub></td>
 <td width="33%" align="center"><img src="photos/21-covered-board-front-detail.jpg" width="280" alt="Front-on view of the covered board from a slightly different angle"><br><sub>Covered board, front, second angle</sub></td>
 </tr>
 <tr>
 <td width="33%" align="center"><img src="photos/22-covered-board-silkscreen-through-cover.jpg" width="280" alt="The covered board held in the hand, with the LMN 3 silkscreen and the heart artwork visible through the translucent plastic"><br><sub>Silkscreen through the cover</sub></td>
 <td width="33%" align="center"><img src="photos/23-covered-board-in-hand.jpg" width="280" alt="The covered board held in the hand, showing the keycaps and the encoder bank"><br><sub>Covered board in hand</sub></td>
-<td width="33%" align="center"><img src="photos/25-covered-board-on-the-desk.jpg" width="280" alt="The covered board on the desk next to a keyboard and a single-board computer"><br><sub>Covered board on the desk</sub></td>
+<td width="33%" align="center"><img src="photos/24-covered-board-top-down.jpg" width="280" alt="Top-down view of the board under its translucent teal printed cover, with the silkscreen visible through the plastic"><br><sub>Covered board, top down</sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><img src="photos/25-covered-board-on-the-desk.jpg" width="280" alt="The covered board on the desk next to a keyboard and a single-board computer"><br><sub>Covered board on the desk</sub></td>
 <td width="33%" align="center"><img src="photos/26-printed-cover-underside.jpg" width="280" alt="Underside of the 3D-printed translucent cover, showing its rubber feet and the mounting holes"><br><sub>The printed cover</sub></td>
 <td width="33%" align="center"><img src="photos/27-bare-board-in-hand-with-case.jpg" width="280" alt="The bare blue PCB held in the hand beside the purple case, with the translucent cover and the display already fitted in the case"><br><sub>The bare board and the case</sub></td>
-<td width="33%" align="center"><img src="photos/28-board-fitted-in-case.jpg" width="280" alt="The board and its cover fitted in the purple case, with the display powered up"><br><sub>Fitted in the case</sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><img src="photos/28-board-fitted-in-case.jpg" width="280" alt="The board and its cover fitted in the purple case, with the display powered up"><br><sub>Fitted in the case</sub></td>
 <td width="33%" align="center"><img src="photos/29-covered-board-in-case.jpg" width="280" alt="The covered board sitting in its purple case, with the USB-C port and a knob visible at the side"><br><sub>Covered board in its case</sub></td>
-<td width="33%" align="center"><img src="photos/30-covered-board-in-case-side.jpg" width="280" alt="Side view of the covered board in its case"><br><sub>Covered board in case, side</sub></td>
 <td width="33%" align="center"><img src="photos/31-board-wired-in-case.jpg" width="280" alt="The board wired inside the purple case with the display connected"><br><sub>Board wired into the case</sub></td>
 </tr>
 <tr>
@@ -207,7 +197,6 @@ Below is the full sequence: the design files, the bare board, the board with its
 
 - **LMN-3** by [stonepreston](https://github.com/FundamentalFrequency/LMN-3-ECAD) - the open-source design this project redesigns for low-profile switches (CC BY-SA 4.0). My work is the Choc re-layout of the board, the cover and the case design, the assembly and the firmware.
 - **[keyswitch-kicad-library](https://github.com/perigoso/keyswitch-kicad-library)** by perigoso - switch footprints used by the reference design.
-- The icon artwork in this project's folder (the robot, the hearts and the NES controller) comes from the upstream LMN-3 project and is **not my own work**.
 - KiCad footprints and 3D models for the encoders, the Teensy 4.1 and the joystick come from the vendors' own libraries.
 
 ---
